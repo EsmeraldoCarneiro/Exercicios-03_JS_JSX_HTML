@@ -19,10 +19,14 @@ Este repositório reúne 6 exercícios práticos fundamentais para o domínio do
 
 ## 🛠️ Instalação e Execução
 
-1. Instale as dependências:
+1. Clone o repositório:
+   git clone https://github.com/EsmeraldoCarneiro/Exercicios-04_JS_JSX_HTML_React.git
+
+
+3. Instale as dependências:
    ```bash
    npm install
-2. Execute o servidir de desenvolvimento
+4. Execute o servidir de desenvolvimento
    ```bash
    npm run dev
 
