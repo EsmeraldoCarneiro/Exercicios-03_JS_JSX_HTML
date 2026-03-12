@@ -17,18 +17,23 @@ Este repositório reúne 6 exercícios práticos fundamentais para o domínio do
 5. **Composição Simples**: Prática de aninhamento de componentes, chamando um componente dentro de outro para construir a interface.
 6. **Arquitetura Modular (Casa, Porta e Janela)**: Divisão de uma aplicação em múltiplos arquivos independentes, utilizando `import` e `export` para orquestrar uma estrutura complexa.
 
-## 🛠️ Instalação e Execução
+## 📦 Como rodar o projeto
 
-1. Clone o repositório:
-   git clone https://github.com/EsmeraldoCarneiro/Exercicios-04_JS_JSX_HTML_React.git
+1. **Clone o repositório:**
+```bash
+git clone https://github.com/EsmeraldoCarneiro/Exercicios-04_JS_JSX_HTML_React.git
 
+```
+2. **Instale as dependências:**
+```bash
+npm install
 
-3. Instale as dependências:
-   ```bash
-   npm install
-4. Execute o servidir de desenvolvimento
-   ```bash
-   npm run dev
+```
+3. **Inicie o servidor de desenvolvimento:**
+```bash
+npm run dev
+
+```
 
 ## 🧠 Visão de Desenvolvedor
 ### Os exercícios foram estruturados seguindo um padrão visual rigoroso:
