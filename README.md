@@ -21,7 +21,7 @@ Este repositório reúne 6 exercícios práticos fundamentais para o domínio do
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/EsmeraldoCarneiro/Exercicios-04_JS_JSX_HTML_React.git
+git clone https://github.com/EsmeraldoCarneiro/Exercicios-03_JS_JSX_HTML_React.git
 
 ```
 2. **Instale as dependências:**
